@@ -3,10 +3,10 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-    <title>Harvester Parts — Independent agricultural marketplace</title>
+    <title>Harvester Parts — Coming Soon</title>
     <meta
       name="description"
-      content="Harvester Parts is an independent marketplace for agricultural parts and machinery. Finance and farm inputs are planned, subject to partner authorization."
+      content="The next chapter of agricultural parts &amp; machinery. A new marketplace for India's farming community is on its way."
     />
     <!-- Pre-launch preview: keep out of search indexes until launch approval. -->
     <meta name="robots" content="noindex, nofollow" />
@@ -17,66 +17,32 @@
     <meta property="og:site_name" content="Harvester Parts" />
     <meta property="og:locale" content="en_IN" />
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="Harvester Parts — Independent agricultural marketplace" />
+    <meta property="og:title" content="Harvester Parts — Coming Soon" />
     <meta
       property="og:description"
-      content="Harvester Parts is an independent marketplace for agricultural parts and machinery. Finance and farm inputs are planned, subject to partner authorization."
+      content="The next chapter of agricultural parts &amp; machinery. A new marketplace for India's farming community is on its way."
     />
-    <meta property="og:url" content="/" />
-    <meta property="og:image" content="/og/harvester-parts-1200x630.png" />
+    <meta property="og:url" content="https://harvesterparts.in/" />
+    <meta property="og:image" content="https://harvesterparts.in/og/harvester-parts-1200x630.png" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta property="og:image:alt" content="Harvester Parts" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="color-scheme" content="dark light" />
-    <meta name="theme-color" content="#14171A" />
+    <meta name="theme-color" content="#0E1114" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="icon" href="/icons/favicon-32.png" sizes="32x32" type="image/png" />
     <link rel="icon" href="/icons/favicon-16.png" sizes="16x16" type="image/png" />
     <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png" />
     <link rel="manifest" href="/manifest.webmanifest" />
-    <script>
-      // Runs before first paint: applies the saved or system theme (no flash) and decides
-      // whether the one-time intro plays. React reads data-intro at boot.
-      (function () {
-        var d = document.documentElement;
-        var theme = null;
-        try {
-          var saved = localStorage.getItem('hp:theme');
-          if (saved === 'light' || saved === 'dark') theme = saved;
-        } catch (e) {}
-        if (!theme) {
-          try {
-            theme = window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
-          } catch (e) {
-            theme = 'dark';
-          }
-        }
-        d.dataset.theme = theme;
-        var meta = document.querySelector('meta[name="theme-color"]');
-        if (meta) meta.setAttribute('content', theme === 'light' ? '#F6F4EE' : '#14171A');
-        try {
-          var q = new URLSearchParams(location.search).get('intro');
-          var shown = null;
-          // Once per browser session on the home page (INTRO_SESSION_KEY in src/app/intro.tsx).
-          // Full or short version is chosen by the app (motion setting / visitor's choice).
-          try { shown = sessionStorage.getItem('hp:intro:session'); } catch (e) {}
-          // ?intro=1 plays it again (honours the motion setting); ?intro=full plays the full sequence.
-          if (q === '1' || q === 'full') d.dataset.intro = 'play';
-          else if (q !== '0' && location.pathname === '/' && !shown) d.dataset.intro = 'play';
-        } catch (e) {}
-      })();
-    </script>
-    <script type="module" crossorigin src="/assets/index-DjaDfNDE.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index--BodFfN-.css">
-    <link rel="preload" href="/assets/manrope-latin-wght-normal-DHIcAJRg.woff2" as="font" type="font/woff2" crossorigin="">
-    <link rel="preload" href="/assets/archivo-latin-wdth-normal-DY7AcnAa.woff2" as="font" type="font/woff2" crossorigin="">
-    <script>(function(){var b="/",m=[["^\\/(parts|machinery)(\\/category\\/[^/]+)?\\/?$",["assets/CataloguePage-CrYeYypi.js","assets/listings-ECV-XUI8.js","assets/summary-DQkiIxhH.js","assets/labels-cc7ZpQ-B.js","assets/locations-BmILOnCP.js","assets/DemoNotice-CDND3DlO.js","assets/Field-DhQp1eOS.js","assets/truck-GP3yHuvK.js","assets/ListingCard-DyVK5GL7.js","assets/ActivityButtons-BLgygpPV.js","assets/States-o3kQfUyS.js","assets/RecentlyViewed-DSjFB1lP.js"]],["^\\/sell\\/?$",["assets/SellHubPage-BTpbfUaJ.js","assets/IconTile-BXJTi_js.js","assets/useDocumentTitle-D1oUH5o8.js","assets/DemoNotice-CDND3DlO.js","assets/listingValidation-L-qSTKgE.js","assets/validation-e26k_sZc.js","assets/file-text-C3f_QC5l.js"]],["^\\/sell\\/(parts|machinery)\\/new",["assets/ListingWizard-BCQm2-i-.js","assets/index-D17Sf5R0.js","assets/httpListingsApi-BfNWug2h.js","assets/photos-BKnN8OxU.js","assets/listingValidation-L-qSTKgE.js","assets/validation-e26k_sZc.js","assets/labels-cc7ZpQ-B.js","assets/locations-BmILOnCP.js","assets/Field-DhQp1eOS.js","assets/ErrorSummary-UTkaF9z7.js","assets/useDocumentTitle-D1oUH5o8.js","assets/DemoNotice-CDND3DlO.js","assets/ListingCard-DyVK5GL7.js","assets/ActivityButtons-BLgygpPV.js","assets/arrow-left-CJqrSI0o.js","assets/send-DBVik1Dj.js","assets/pencil-Bv7qq6EC.js"]],["^\\/saved\\/?$",["assets/SavedPage-CcbZ2mJZ.js","assets/summary-DQkiIxhH.js","assets/useDocumentTitle-D1oUH5o8.js","assets/DemoNotice-CDND3DlO.js","assets/ListingCard-DyVK5GL7.js","assets/labels-cc7ZpQ-B.js","assets/locations-BmILOnCP.js","assets/ActivityButtons-BLgygpPV.js","assets/States-o3kQfUyS.js","assets/RecentlyViewed-DSjFB1lP.js","assets/ActivityPages.module-DRDxgaCA.js","assets/bookmark-Db-VRIhK.js"]],["^\\/compare\\/?$",["assets/ComparePage-Cwr3eLTx.js","assets/labels-cc7ZpQ-B.js","assets/locations-BmILOnCP.js","assets/useDocumentTitle-D1oUH5o8.js","assets/DemoNotice-CDND3DlO.js","assets/States-o3kQfUyS.js","assets/ActivityPages.module-DRDxgaCA.js","assets/message-square-DZP2Skwd.js"]],["^\\/sign-(in|up)\\/?$|^\\/forgot-password\\/?$",["assets/AuthPages-DAEDNAE6.js","assets/Field-DhQp1eOS.js","assets/ErrorSummary-UTkaF9z7.js","assets/PasswordField-D9yPTuvS.js","assets/eye-C0XC6v5D.js","assets/useDocumentTitle-D1oUH5o8.js","assets/validation-e26k_sZc.js","assets/layout-dashboard-DeBeexVF.js"]],["^\\/account\\/?$|^\\/account\\/(profile|settings|notifications)\\/?$",["assets/BuyerPages-DQ3qOzgf.js","assets/index-4SkdW_Pr.js","assets/index-BpBJY81B.js","assets/httpListingsApi-BfNWug2h.js","assets/index-eRRP4rPT.js","assets/locations-BmILOnCP.js","assets/Field-DhQp1eOS.js","assets/ErrorSummary-UTkaF9z7.js","assets/PasswordField-D9yPTuvS.js","assets/eye-C0XC6v5D.js","assets/useDocumentTitle-D1oUH5o8.js","assets/validation-e26k_sZc.js","assets/summary-DQkiIxhH.js","assets/RecentlyViewed-DSjFB1lP.js","assets/ListingCard-DyVK5GL7.js","assets/labels-cc7ZpQ-B.js","assets/ActivityButtons-BLgygpPV.js","assets/States-o3kQfUyS.js","assets/EnquiryParts-BH8TFJQX.js","assets/truck-GP3yHuvK.js","assets/map-pin-OVELDyb0.js","assets/message-square-DZP2Skwd.js","assets/circle-dashed-B3TfEBHk.js","assets/archive-BTDVYF9O.js","assets/AccountLayout-KiWoDhyl.js","assets/DemoNotice-CDND3DlO.js","assets/layout-dashboard-DeBeexVF.js"]],["^\\/(account|seller)\\/enquiries(\\/|$)",["assets/EnquiryPages-Dj29lHFm.js","assets/index-4SkdW_Pr.js","assets/index-BpBJY81B.js","assets/httpListingsApi-BfNWug2h.js","assets/index-eRRP4rPT.js","assets/Field-DhQp1eOS.js","assets/useDocumentTitle-D1oUH5o8.js","assets/AccountLayout-KiWoDhyl.js","assets/DemoNotice-CDND3DlO.js","assets/layout-dashboard-DeBeexVF.js","assets/map-pin-OVELDyb0.js","assets/truck-GP3yHuvK.js","assets/States-o3kQfUyS.js","assets/EnquiryParts-BH8TFJQX.js","assets/message-square-DZP2Skwd.js","assets/circle-dashed-B3TfEBHk.js","assets/archive-BTDVYF9O.js","assets/arrow-left-CJqrSI0o.js","assets/send-DBVik1Dj.js"]],["^\\/seller(\\/(listings|profile))?\\/?$",["assets/SellerPages-Cwj3ExzO.js","assets/index-4SkdW_Pr.js","assets/index-BpBJY81B.js","assets/httpListingsApi-BfNWug2h.js","assets/index-eRRP4rPT.js","assets/labels-cc7ZpQ-B.js","assets/locations-BmILOnCP.js","assets/Field-DhQp1eOS.js","assets/ErrorSummary-UTkaF9z7.js","assets/useDocumentTitle-D1oUH5o8.js","assets/validation-e26k_sZc.js","assets/States-o3kQfUyS.js","assets/listingValidation-L-qSTKgE.js","assets/EnquiryParts-BH8TFJQX.js","assets/truck-GP3yHuvK.js","assets/map-pin-OVELDyb0.js","assets/message-square-DZP2Skwd.js","assets/circle-dashed-B3TfEBHk.js","assets/archive-BTDVYF9O.js","assets/AccountLayout-KiWoDhyl.js","assets/DemoNotice-CDND3DlO.js","assets/layout-dashboard-DeBeexVF.js","assets/file-text-C3f_QC5l.js","assets/play-D2G2mReG.js","assets/pause-DFyopzau.js","assets/copy-Xesf8AFc.js","assets/eye-C0XC6v5D.js","assets/package-check-ECpholj1.js"]],["^\\/legal(\\/|$)",["assets/LegalPages-DbBUbzCt.js","assets/circle-dashed-B3TfEBHk.js"]]],p=location.pathname,s={};if(p.indexOf(b)===0)p=p.slice(b.length-1);m.forEach(function(r){if(new RegExp(r[0]).test(p))r[1].forEach(function(f){if(s[f])return;s[f]=1;var l=document.createElement('link');if(/\.css$/.test(f)){l.rel='preload';l.as='style'}else{l.rel='modulepreload'}l.href=b+f;document.head.appendChild(l)})})})();</script>
+    <script>document.documentElement.dataset.theme="dark";</script>
+    <script type="module" crossorigin src="/assets/index-iSkmHB78.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-lauc3hAg.css">
+      <link rel="preload" href="/assets/manrope-latin-wght-normal-DHIcAJRg.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/assets/archivo-latin-wdth-normal-DY7AcnAa.woff2" as="font" type="font/woff2" crossorigin />
   </head>
   <body>
     <div id="root"></div>
-    <noscript>
-      <p style="padding:24px;font-family:system-ui">Harvester Parts needs JavaScript enabled in this preview build.</p>
-    </noscript>
+    <noscript><main style="min-height:100vh;display:grid;place-items:center;padding:24px;background:#0e1114;color:#f4f6f8;font-family:system-ui,sans-serif;text-align:center"><div><p style="letter-spacing:.2em;text-transform:uppercase;color:#ecd086;font-size:12px">HARVESTER PARTS · PRE-LAUNCH</p><h1 style="margin:12px 0;font-size:44px;letter-spacing:.08em">COMING SOON</h1><p>The next chapter of agricultural parts &amp; machinery.</p><p style="color:#c8d1da">A new marketplace for India&#39;s farming community is on its way.</p><p style="margin-top:20px"><a href="https://harvester-parts-staging.pages.dev/sign-in" style="color:#ecd086">Team Login</a></p><p style="margin-top:16px;font-size:12px;color:#c8d1da">Photo credit: Combine in wheat field by Dan Kollmann (CC BY-SA 3.0).</p></div></main></noscript>
   </body>
 </html>

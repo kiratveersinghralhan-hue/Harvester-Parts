@@ -1,4 +1,4 @@
-// Retires the previous harvesterparts.in service worker (v115).
+// Retires any previous harvesterparts.in offline service worker (v115).
 self.addEventListener('install', function () { self.skipWaiting(); });
 self.addEventListener('activate', function (event) {
   event.waitUntil((async function () {
