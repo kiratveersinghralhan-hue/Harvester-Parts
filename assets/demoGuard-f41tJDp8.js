@@ -1,0 +1,1 @@
+function n(t){const s=(t.title??"").toUpperCase(),e=(t.partNumber??"").toUpperCase(),r=(t.sku??"").toUpperCase();return!!(s.includes("DEMO / TEST ONLY")||s.includes("[DEMO / TEST ONLY]")||e.startsWith("DEMO-TEST")||r.startsWith("DEMO-TEST"))}export{n as i};

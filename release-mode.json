@@ -1,11 +1,10 @@
 {
-  "mode": "coming-soon",
-  "domain": "harvesterparts.in",
-  "publicMarketplace": false,
-  "indexing": false,
-  "apiIntegrations": false,
+  "mode": "public-marketplace",
   "realTransactions": false,
   "paymentMode": "disabled",
+  "accounts": "production-supabase-auth",
   "syntheticProviders": false,
-  "teamLoginTarget": "https://harvester-parts-staging.pages.dev/sign-in"
+  "catalogue": "verified-seller-inventory",
+  "contract": "r6.2",
+  "hostedBackendValidated": true
 }
