@@ -1,7 +1,7 @@
 {
-  "name": "Harvester Parts",
-  "short_name": "Harvester Parts",
-  "description": "Independent agricultural marketplace — parts and machinery.",
+  "name": "Harvester Parts | SPCI",
+  "short_name": "Harvester Parts | SPCI",
+  "description": "Harvester Parts | SPCI (Spare Parts Corporation of India, proposed name) — independent agricultural spare parts platform.",
   "start_url": "./",
   "display": "standalone",
   "background_color": "#101715",
