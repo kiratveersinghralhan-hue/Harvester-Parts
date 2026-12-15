@@ -1,10 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://harvesterparts.in/</loc></url>
+  <url><loc>https://harvesterparts.in/home</loc></url>
   <url><loc>https://harvesterparts.in/parts</loc></url>
-  <url><loc>https://harvesterparts.in/machinery</loc></url>
-  <url><loc>https://harvesterparts.in/explorer</loc></url>
-  <url><loc>https://harvesterparts.in/sell</loc></url>
-  <url><loc>https://harvesterparts.in/finance</loc></url>
-  <url><loc>https://harvesterparts.in/farm-inputs</loc></url>
+  <url><loc>https://harvesterparts.in/categories</loc></url>
+  <url><loc>https://harvesterparts.in/brands</loc></url>
+  <url><loc>https://harvesterparts.in/legal</loc></url>
+  <url><loc>https://harvesterparts.in/legal/terms-and-conditions</loc></url>
+  <url><loc>https://harvesterparts.in/legal/privacy-policy</loc></url>
+  <url><loc>https://harvesterparts.in/legal/refund-cancellation-policy</loc></url>
+  <url><loc>https://harvesterparts.in/legal/shipping-delivery-policy</loc></url>
+  <url><loc>https://harvesterparts.in/legal/razorpay-payment-policy</loc></url>
+  <url><loc>https://harvesterparts.in/legal/seller-payout-policy</loc></url>
+  <url><loc>https://harvesterparts.in/legal/seller-policy</loc></url>
+  <url><loc>https://harvesterparts.in/legal/buyer-policy</loc></url>
+  <url><loc>https://harvesterparts.in/legal/fees-commission-policy</loc></url>
+  <url><loc>https://harvesterparts.in/legal/prohibited-items-policy</loc></url>
+  <url><loc>https://harvesterparts.in/legal/dispute-resolution-policy</loc></url>
+  <url><loc>https://harvesterparts.in/legal/grievance-redressal</loc></url>
 </urlset>
