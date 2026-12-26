@@ -1,0 +1,1 @@
+import{j as e}from"./index-ozvF6duI.js";import{B as i}from"./BrandMonogram-CCxorucz.js";function l({brand:o,size:r="card",subtitle:a,interactive:m=!1,className:n}){const s=o.monogram||o.name.split(/\s+/).filter(Boolean).slice(0,2).map(t=>t[0]).join("").toUpperCase();return e.jsx(i,{brand:{...o,monogram:s},size:r,subtitle:a,interactive:m,className:n})}export{l as B};
